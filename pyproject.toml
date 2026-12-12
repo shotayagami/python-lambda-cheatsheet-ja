@@ -1,0 +1,13 @@
+[project]
+name = "python-lambda-cheatsheet-ja"
+version = "0.1.0"
+description = "Java 経験者向けの Python / AWS Lambda チートシート"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "aws-lambda-powertools",
+    "boto3",
+    "pytest",
+]
