@@ -119,3 +119,7 @@ GitHub Actions は main への push と pull request のたびに、上のコマ
 
 [aws-lambda-tutorial](https://github.com/shotayagami/aws-lambda-tutorial) は Python を知っている人向けの Lambda の速習ガイドで、API Gateway・DynamoDB・SAM・SQS・Cognito を扱います。
 このリポジトリで Python の書き方に慣れてから、そちらで Lambda と周辺のサービスの使い方を学ぶ順を勧めます。
+
+## ライセンス
+
+このリポジトリの文書とコードは [CC0 1.0](LICENSE) で公開しており、許諾を取らずに複製・改変・再配布することができます。
